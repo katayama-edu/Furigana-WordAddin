@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 12px;
+  font-family: "Segoe UI", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+  font-size: 13px;
+  color: #201f1e;
+  background: #faf9f8;
+}
+
+header h1 {
+  margin: 0 0 2px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.subtitle {
+  margin: 0 0 12px;
+  font-size: 11px;
+  color: #605e5c;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #edebe9;
+  border-radius: 4px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.label {
+  margin: 0 0 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.hint {
+  margin: 8px 0 0;
+  font-size: 10.5px;
+  line-height: 1.5;
+  color: #605e5c;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.unit {
+  color: #605e5c;
+}
+
+input[type="number"] {
+  width: 70px;
+  padding: 5px 6px;
+  border: 1px solid #8a8886;
+  border-radius: 2px;
+  font-size: 13px;
+}
+
+input[type="number"]:disabled {
+  background: #f3f2f1;
+  color: #a19f9d;
+}
+
+.btn {
+  padding: 7px 12px;
+  border: 1px solid #8a8886;
+  border-radius: 2px;
+  background: #fff;
+  color: #201f1e;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn:hover:not(:disabled) {
+  background: #f3f2f1;
+}
+
+.btn:disabled {
+  color: #a19f9d;
+  border-color: #c8c6c4;
+  cursor: default;
+}
+
+.btn-primary {
+  background: #2b579a;
+  border-color: #2b579a;
+  color: #fff;
+  font-weight: 600;
+  width: 100%;
+  margin-bottom: 6px;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #204072;
+}
+
+.btn:not(.btn-primary):not(.btn-small):not(.btn-icon) {
+  width: 100%;
+}
+
+.btn-small {
+  padding: 5px 8px;
+  font-size: 11.5px;
+}
+
+.btn-icon {
+  padding: 4px 8px;
+  font-size: 15px;
+  line-height: 1.2;
+}
+
+.raise-row {
+  justify-content: flex-start;
+}
+
+.raise-value {
+  min-width: 52px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.status-log {
+  max-height: 120px;
+  overflow-y: auto;
+  font-size: 11px;
+  line-height: 1.6;
+  color: #605e5c;
+}
+
+.status-log .err {
+  color: #a4262c;
+}
+
+.status-log .ok {
+  color: #107c10;
+}
+
+.loading {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(250, 249, 248, 0.94);
+  font-size: 13px;
+  color: #605e5c;
+}
+
+.loading.hidden {
+  display: none;
+}
+
+#app.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
