@@ -12,16 +12,16 @@
   <DefaultLocale>ja-JP</DefaultLocale>
   <DisplayName DefaultValue="自動ルビツール" />
   <Description DefaultValue="選択した範囲の漢字にオフライン辞書でふりがな(ルビ)を自動付与するアドインです。" />
-  <IconUrl DefaultValue="https://katayama-edu.github.io/Furigana/assets/icon-32.png" />
-  <HighResolutionIconUrl DefaultValue="https://katayama-edu.github.io/Furigana/assets/icon-80.png" />
-  <SupportUrl DefaultValue="https://katayama-edu.github.io/Furigana" />
+  <IconUrl DefaultValue="https://katayama-edu.github.io/Furigana-WordAddin/Furigana/assets/icon-32.png" />
+  <HighResolutionIconUrl DefaultValue="https://katayama-edu.github.io/Furigana-WordAddin/Furigana/assets/icon-80.png" />
+  <SupportUrl DefaultValue="https://katayama-edu.github.io/Furigana-WordAddin/Furigana" />
 
   <Hosts>
     <Host Name="Document" />
   </Hosts>
 
   <DefaultSettings>
-    <SourceLocation DefaultValue="https://katayama-edu.github.io/Furigana/taskpane.html" />
+    <SourceLocation DefaultValue="https://katayama-edu.github.io/Furigana-WordAddin/Furigana/taskpane.html" />
   </DefaultSettings>
 
   <Permissions>ReadWriteDocument</Permissions>
@@ -68,21 +68,21 @@
     </Hosts>
     <Resources>
       <bt:Images>
-        <bt:Image id="Icon.16x16" DefaultValue="https://katayama-edu.github.io/Furigana/assets/icon-16.png" />
-        <bt:Image id="Icon.32x32" DefaultValue="https://katayama-edu.github.io/Furigana/assets/icon-32.png" />
-        <bt:Image id="Icon.80x80" DefaultValue="https://katayama-edu.github.io/Furigana/assets/icon-80.png" />
+        <bt:Image id="Icon.16x16" DefaultValue="https://katayama-edu.github.io/Furigana-WordAddin/Furigana/assets/icon-16.png" />
+        <bt:Image id="Icon.32x32" DefaultValue="https://katayama-edu.github.io/Furigana-WordAddin/Furigana/assets/icon-32.png" />
+        <bt:Image id="Icon.80x80" DefaultValue="https://katayama-edu.github.io/Furigana-WordAddin/Furigana/assets/icon-80.png" />
       </bt:Images>
       <bt:Urls>
-        <bt:Url id="Taskpane.Url" DefaultValue="https://katayama-edu.github.io/Furigana/taskpane.html" />
-        <bt:Url id="GetStarted.LearnMoreUrl" DefaultValue="https://katayama-edu.github.io/Furigana" />
+        <bt:Url id="Taskpane.Url" DefaultValue="https://katayama-edu.github.io/Furigana-WordAddin/Furigana/taskpane.html" />
+        <bt:Url id="GetStarted.LearnMoreUrl" DefaultValue="https://katayama-edu.github.io/Furigana-WordAddin/Furigana" />
       </bt:Urls>
       <bt:ShortStrings>
         <bt:String id="GetStarted.Title" DefaultValue="自動ルビツールが追加されました" />
         <bt:String id="RubyGroup.Label" DefaultValue="ルビ" />
         <bt:String id="TaskpaneButton.Label" DefaultValue="ルビツール" />
-        <bt:String id="TaskpaneButton.Tooltip" DefaultValue="選択範囲にルビを追加/削除するタスクペインを開きます" />
       </bt:ShortStrings>
       <bt:LongStrings>
+        <bt:String id="TaskpaneButton.Tooltip" DefaultValue="選択範囲にルビを追加/削除するタスクペインを開きます" />
         <bt:String id="GetStarted.Description" DefaultValue="「ホーム」タブの「ルビツール」ボタンからタスクペインを開いて使います。" />
       </bt:LongStrings>
     </Resources>
